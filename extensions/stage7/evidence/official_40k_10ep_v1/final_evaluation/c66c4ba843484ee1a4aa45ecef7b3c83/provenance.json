@@ -1,0 +1,20 @@
+{
+  "selection_sha256": "85d28044fd5cb96fccdf88d995049545579c127ff5d2c51575f2682e9cead233",
+  "package_sha256": "5d148299263e7963508eaf6ac8ea817f2f836fdd7351605e34528b93bb4edb5a",
+  "protocol_sha256": "38347db3d7e7887fe2d34a00e0c9e3408bb2cd49ecf3d73dbd68a36f57999a83",
+  "final_split_sha256": "e65dd602a24ca8a49a5bf587d5e4fa59752f0ba5f23686b988c6c5ce182f1df7",
+  "dataset_revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "model_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "python": "3.13.16",
+  "gpu": "Tesla T4",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.0",
+    "datasets": "4.8.5",
+    "tokenizers": "0.23.3"
+  },
+  "cuda_build": "13.0",
+  "batch_size": 16,
+  "evaluation": "FP32, model.eval(), inference_mode, manifest order",
+  "loss": "mean cross-entropy in float64 from saved FP32 logits"
+}

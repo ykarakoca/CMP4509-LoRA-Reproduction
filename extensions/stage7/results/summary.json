@@ -1,0 +1,57 @@
+{
+  "methods": {
+    "full": {
+      "accuracy_pct": {
+        "mean": 94.53363914373088,
+        "sample_sd": 0.5656975759537005
+      },
+      "cross_entropy": {
+        "mean": 0.25028645683394213,
+        "sample_sd": 0.04346958470436988
+      },
+      "trainable": {
+        "mean": 124647170,
+        "sample_sd": 0.0
+      },
+      "train_minutes": {
+        "mean": 52.85490303201668,
+        "sample_sd": 0.6122357632477347
+      },
+      "peak_allocated_gib": {
+        "mean": 2.541230042775472,
+        "sample_sd": 0.0042165457889447484
+      }
+    },
+    "lora8": {
+      "accuracy_pct": {
+        "mean": 94.30428134556576,
+        "sample_sd": 0.43416730472478965
+      },
+      "cross_entropy": {
+        "mean": 0.22237154165015832,
+        "sample_sd": 0.01109421062587641
+      },
+      "trainable": {
+        "mean": 887042,
+        "sample_sd": 0.0
+      },
+      "train_minutes": {
+        "mean": 31.08295830756667,
+        "sample_sd": 0.814192238035644
+      },
+      "peak_allocated_gib": {
+        "mean": 0.9458430608113607,
+        "sample_sd": 0.00013845476876644082
+      }
+    }
+  },
+  "gap_pp": 0.22935779816512536,
+  "predictions": 5232,
+  "evaluator_transformers": "5.24.0",
+  "max_ce_error": 1.1102230246251565e-16,
+  "reduction_pct": {
+    "trainable": 99.28835768994996,
+    "train_minutes": 41.1919112050243,
+    "peak_allocated_gib": 62.78010865248811
+  }
+}

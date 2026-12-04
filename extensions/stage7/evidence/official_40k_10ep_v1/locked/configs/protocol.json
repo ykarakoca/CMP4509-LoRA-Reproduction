@@ -1,0 +1,121 @@
+{
+  "baseline_commit": "ff0bffcbb1ac81f306c5767caab371609f04772a",
+  "checkpoint_selection": {
+    "dataset": "tuning",
+    "exact_tie": "earliest_epoch",
+    "format": "model_restoration_only_not_exact_training_resume",
+    "primary": "maximum_accuracy",
+    "tiebreaker": "minimum_loss"
+  },
+  "data": {
+    "configuration": "sst2",
+    "dataset": "nyu-mll/glue",
+    "manifest_file_sha256": "d4bbea4dacb5b52b403c8d8bbdad5c92aeb1a3b9993ab83aef3fdadf2504b8e3",
+    "manifest_path": "configs/sst2_split_manifest.json",
+    "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+    "splits": {
+      "final_evaluation": {
+        "sha256": "e65dd602a24ca8a49a5bf587d5e4fa59752f0ba5f23686b988c6c5ce182f1df7",
+        "size": 872
+      },
+      "training": {
+        "sha256": "04e150a3a929cfacf9878eaeda9cc7524d2a24efc0b82cc30e228afb42146918",
+        "size": 40000
+      },
+      "tuning": {
+        "sha256": "846a42ab1c6675c4de37484df21acd833c5b598eb33d4cd8ea324c8738296a89",
+        "size": 1000
+      }
+    }
+  },
+  "development_runner_sha256": "156ac7a16361947955e04469b9a7337c2685670a78d5f077693eae044cff5b48",
+  "expected_trainable_parameters": {
+    "full": 124647170,
+    "lora8": 887042
+  },
+  "final_evaluation_gate": "six distinct completed and reload-verified checkpoints with verified hashes and a frozen selection index",
+  "fresh_pretrained_model_per_run": true,
+  "learning_rates": {
+    "full": 2e-05,
+    "lora8": 0.0005
+  },
+  "lora": {
+    "alpha": 8,
+    "encoder_layers": 12,
+    "rank": 8,
+    "targets": [
+      "query",
+      "value"
+    ],
+    "train_classifier": true
+  },
+  "measurement": {
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "execution": "one_fresh_python_process_per_official_run",
+    "gpu": "Tesla T4",
+    "gpu_memory": "maximum_training_peak_allocated_and_reserved_across_epochs",
+    "memory_scope": "PyTorch_allocator_not_total_physical_VRAM",
+    "record_pre_model_gpu_memory_baseline": true,
+    "training_time": "sum_of_synchronized_epoch_training_loop_seconds",
+    "training_time_excludes": [
+      "model_loading",
+      "evaluation",
+      "checkpoint_writes",
+      "reload"
+    ]
+  },
+  "methods": [
+    "full",
+    "lora8"
+  ],
+  "model_name": "FacebookAI/roberta-base",
+  "model_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "official_run_count": 6,
+  "packages": {
+    "datasets": "4.8.5",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1"
+  },
+  "recovery": "one process per run; archive interrupted attempt; restart from seed",
+  "schema_version": 1,
+  "seeds": [
+    17,
+    42,
+    123
+  ],
+  "source_sha256": {
+    "lora_injection.py": "51996ada8cbd2f18d3cfddaec2473fce7f070bc0fe68d07c64e35f7327a6d8c4",
+    "lora_linear.py": "fbf21a51bd7181973e090205cf83f2abdcd3c0a9d964dfa0a8fcc0e506ca4fe1"
+  },
+  "stage": 7,
+  "status": "locked",
+  "training": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "dataloader": "fresh_separate_generator_seeded_with_run_seed",
+    "drop_last": false,
+    "early_stopping": false,
+    "epochs": 10,
+    "eps": 1e-08,
+    "gradient_accumulation": 2,
+    "gradient_clipping": null,
+    "max_length": 128,
+    "microbatch_size": 16,
+    "optimizer": "AdamW",
+    "optimizer_steps_per_epoch": 1250,
+    "optimizer_steps_per_run": 12500,
+    "padding": "dynamic_per_batch",
+    "partial_group": "normalize_gradients_by_actual_group_sample_count",
+    "precision": "float32_no_amp",
+    "rng": "seed_before_model_init_and_reset_before_training",
+    "scheduler": "linear_warmup_then_decay",
+    "training_mode": "model.train_for_all_methods_including_head_only",
+    "warmup_ratio": 0.06,
+    "warmup_steps": 750,
+    "weight_decay": 0.01
+  }
+}

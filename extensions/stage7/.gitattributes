@@ -1,0 +1,3 @@
+# Preserve the exact evidence bytes checked by SHA-256, including original line endings.
+evidence/** -text
+results/** -text

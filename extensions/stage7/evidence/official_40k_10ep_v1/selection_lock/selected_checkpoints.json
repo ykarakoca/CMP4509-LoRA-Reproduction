@@ -1,0 +1,129 @@
+{
+  "package_sha256": "5d148299263e7963508eaf6ac8ea817f2f836fdd7351605e34528b93bb4edb5a",
+  "protocol_sha256": "38347db3d7e7887fe2d34a00e0c9e3408bb2cd49ecf3d73dbd68a36f57999a83",
+  "runs": [
+    {
+      "checkpoint_bytes": 498663990,
+      "checkpoint_path": "runs/official/full_seed17_20261130T171732Z_b8314e9e/best_model.pt",
+      "checkpoint_sha256": "2d4a39c2c8bddf67b7ad1886fe4abfe18d56117c9737d977a6a114d1b0a7ccd5",
+      "gpu": "Tesla T4",
+      "method": "full",
+      "packages": {
+        "datasets": "4.8.5",
+        "scikit-learn": "1.6.1",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.22.1"
+      },
+      "reload_max_abs_logit_difference": 0.0,
+      "result_path": "runs/official/full_seed17_20261130T171732Z_b8314e9e/result.json",
+      "result_sha256": "92882cfa3031dd20a35de4657058593941f17e89320c1ad6b280b764df2a7355",
+      "seed": 17,
+      "selected_epoch": 7,
+      "tuning_accuracy": 0.955,
+      "tuning_loss": 0.20278946838947012
+    },
+    {
+      "checkpoint_bytes": 498663990,
+      "checkpoint_path": "runs/official/full_seed42_20261130T201620Z_2305b368/best_model.pt",
+      "checkpoint_sha256": "5277dffde2a0829451aee6403073de732b9ba9d2a6466126af60f9d0a17e4ff5",
+      "gpu": "Tesla T4",
+      "method": "full",
+      "packages": {
+        "datasets": "4.8.5",
+        "scikit-learn": "1.6.1",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.22.1"
+      },
+      "reload_max_abs_logit_difference": 0.0,
+      "result_path": "runs/official/full_seed42_20261130T201620Z_2305b368/result.json",
+      "result_sha256": "5820a792765f9c2a24d79bcb0594a86894f32aea177c3edafbfcd181757318cd",
+      "seed": 42,
+      "selected_epoch": 7,
+      "tuning_accuracy": 0.952,
+      "tuning_loss": 0.22195296836318448
+    },
+    {
+      "checkpoint_bytes": 498663990,
+      "checkpoint_path": "runs/official/full_seed123_20261130T211459Z_ebe440a2/best_model.pt",
+      "checkpoint_sha256": "49651940c8c1c6288e0ca1d2841bb9c44f2c9ac937f12af2870e8f8f28bc7be4",
+      "gpu": "Tesla T4",
+      "method": "full",
+      "packages": {
+        "datasets": "4.8.5",
+        "scikit-learn": "1.6.1",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.22.1"
+      },
+      "reload_max_abs_logit_difference": 0.0,
+      "result_path": "runs/official/full_seed123_20261130T211459Z_ebe440a2/result.json",
+      "result_sha256": "35e7b9210ee7798e3801d5531118c43a788fe7925e29f734eb0e738767235c17",
+      "seed": 123,
+      "selected_epoch": 10,
+      "tuning_accuracy": 0.956,
+      "tuning_loss": 0.24924129400937817
+    },
+    {
+      "checkpoint_bytes": 3569117,
+      "checkpoint_path": "runs/official/lora8_seed17_20261130T221104Z_e6891368/best_model.pt",
+      "checkpoint_sha256": "1a21953577756771f465b304e3d662cda3446aa98937feba3501b0702abdda40",
+      "gpu": "Tesla T4",
+      "method": "lora8",
+      "packages": {
+        "datasets": "4.8.5",
+        "scikit-learn": "1.6.1",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.22.1"
+      },
+      "reload_max_abs_logit_difference": 0.0,
+      "result_path": "runs/official/lora8_seed17_20261130T221104Z_e6891368/result.json",
+      "result_sha256": "59c3e4dc284a93154a158ae71b8ff17b344b301b97696ce43d495408d21aa519",
+      "seed": 17,
+      "selected_epoch": 7,
+      "tuning_accuracy": 0.951,
+      "tuning_loss": 0.17354635865241289
+    },
+    {
+      "checkpoint_bytes": 3569117,
+      "checkpoint_path": "runs/official/lora8_seed42_20261201T224712Z_95ef4483/best_model.pt",
+      "checkpoint_sha256": "0c0786729bb07be8b68f3cea56644bd75bae46919d493d82decc7627d860f5c8",
+      "gpu": "Tesla T4",
+      "method": "lora8",
+      "packages": {
+        "datasets": "4.8.5",
+        "scikit-learn": "1.6.1",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.22.1"
+      },
+      "reload_max_abs_logit_difference": 0.0,
+      "result_path": "runs/official/lora8_seed42_20261201T224712Z_95ef4483/result.json",
+      "result_sha256": "a679e35cfe84c74dd4eda7327653bd5b45e085d60f16be62f0d8565bedf68554",
+      "seed": 42,
+      "selected_epoch": 10,
+      "tuning_accuracy": 0.95,
+      "tuning_loss": 0.17295126117020845
+    },
+    {
+      "checkpoint_bytes": 3569117,
+      "checkpoint_path": "runs/official/lora8_seed123_20261202T213357Z_972aea6a/best_model.pt",
+      "checkpoint_sha256": "b2a73ce410cf23dabe4d5b3edb6c3fb003a6ca2736ab5d54471ff31513a28d4c",
+      "gpu": "Tesla T4",
+      "method": "lora8",
+      "packages": {
+        "datasets": "4.8.5",
+        "scikit-learn": "1.6.1",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.23.0"
+      },
+      "reload_max_abs_logit_difference": 0.0,
+      "result_path": "runs/official/lora8_seed123_20261202T213357Z_972aea6a/result.json",
+      "result_sha256": "938ad3b52845631c1ce77cf98998364741a5b8a0f028ef69ca1773eb2b62f8fa",
+      "seed": 123,
+      "selected_epoch": 8,
+      "tuning_accuracy": 0.953,
+      "tuning_loss": 0.16358840983733536
+    }
+  ],
+  "split_manifest_sha256": "d4bbea4dacb5b52b403c8d8bbdad5c92aeb1a3b9993ab83aef3fdadf2504b8e3",
+  "stage": 7,
+  "status": "frozen_before_final_evaluation"
+}

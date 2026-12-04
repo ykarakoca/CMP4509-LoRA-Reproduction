@@ -1,0 +1,23 @@
+{
+  "method": "lora8",
+  "seed": 42,
+  "selected_epoch": 10,
+  "checkpoint_sha256": "0c0786729bb07be8b68f3cea56644bd75bae46919d493d82decc7627d860f5c8",
+  "training_transformers": "5.22.1",
+  "examples": 872,
+  "correct": 825,
+  "accuracy": 0.9461009174311926,
+  "cross_entropy": 0.2298790844670066,
+  "confusion_matrix_true_rows_predicted_columns": [
+    [
+      402,
+      26
+    ],
+    [
+      21,
+      423
+    ]
+  ],
+  "predictions_file": "lora8_seed42_predictions.json",
+  "predictions_sha256": "8294220725cb3927bbc9164b874a645df17ab08e9b984274ce4dd593059fe1b7"
+}

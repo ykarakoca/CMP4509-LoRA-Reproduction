@@ -1,0 +1,9 @@
+{
+  "configs/protocol.json": "38347db3d7e7887fe2d34a00e0c9e3408bb2cd49ecf3d73dbd68a36f57999a83",
+  "configs/sst2_split_manifest.json": "d4bbea4dacb5b52b403c8d8bbdad5c92aeb1a3b9993ab83aef3fdadf2504b8e3",
+  "src/lora_injection.py": "51996ada8cbd2f18d3cfddaec2473fce7f070bc0fe68d07c64e35f7327a6d8c4",
+  "src/lora_linear.py": "fbf21a51bd7181973e090205cf83f2abdcd3c0a9d964dfa0a8fcc0e506ca4fe1",
+  "src/stage5_official_runtime.py": "4874667d273f9d543993df352b6346c9f2dee4b77a9b9f85ef02204b169f5a3b",
+  "src/stage5_runtime.py": "156ac7a16361947955e04469b9a7337c2685670a78d5f077693eae044cff5b48",
+  "src/train_worker.py": "94c7b377a2cfdd410cd59c4fdc38ce583799cce80bb204353d283062fe915a3f"
+}

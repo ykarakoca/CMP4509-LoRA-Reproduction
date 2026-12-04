@@ -1,0 +1,87 @@
+{
+  "phase": "feasibility",
+  "commit": "ff0bffcbb1ac81f306c5767caab371609f04772a",
+  "manifest_sha256": "51b7d2e7a34b10b3e4110ca3cc3df37aceaff5de70e0bf34cd8afc3bd82e7b14",
+  "source_sha256": {
+    "lora_linear.py": "fbf21a51bd7181973e090205cf83f2abdcd3c0a9d964dfa0a8fcc0e506ca4fe1",
+    "lora_injection.py": "51996ada8cbd2f18d3cfddaec2473fce7f070bc0fe68d07c64e35f7327a6d8c4",
+    "stage5_official_runtime.py": "4874667d273f9d543993df352b6346c9f2dee4b77a9b9f85ef02204b169f5a3b"
+  },
+  "gpu": "Tesla T4",
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "cuda_build": "13.0",
+  "packages": {
+    "transformers": "5.22.1",
+    "datasets": "4.8.5",
+    "tokenizers": "0.23.3",
+    "huggingface_hub": "1.33.0"
+  },
+  "model_download_or_cache_seconds": 6.08,
+  "data_preparation_40k_and_tuning_seconds": 12.79,
+  "methods": {
+    "full": {
+      "method": "full",
+      "block_seconds": [
+        7.565,
+        7.333
+      ],
+      "examples_per_second": 137.47,
+      "setup_seconds_cached": 0.52,
+      "tuning_1000_seconds": 2.14,
+      "peak_training_allocated_GiB": 2.412,
+      "peak_training_reserved_GiB": 2.697,
+      "checkpoint_MiB": 475.56,
+      "drive_save_and_hash_seconds": 4.71,
+      "restore_and_verify_seconds": 3.37,
+      "checkpoint_sha256": "64de6035a85963cae402481ca7c88075b9dafb53567cda1587106f13d8432c86",
+      "max_reload_logit_difference": 0.0,
+      "estimates": {
+        "30000": {
+          "training_min_per_epoch": 3.64,
+          "run_min_if_1_save": 36.91,
+          "run_min_if_10_saves": 37.61
+        },
+        "40000": {
+          "training_min_per_epoch": 4.85,
+          "run_min_if_1_save": 49.03,
+          "run_min_if_10_saves": 49.74
+        }
+      }
+    },
+    "lora8": {
+      "method": "lora8",
+      "block_seconds": [
+        4.642,
+        4.486
+      ],
+      "examples_per_second": 224.36,
+      "setup_seconds_cached": 0.47,
+      "tuning_1000_seconds": 2.39,
+      "peak_training_allocated_GiB": 0.864,
+      "peak_training_reserved_GiB": 1.033,
+      "checkpoint_MiB": 3.4,
+      "drive_save_and_hash_seconds": 0.09,
+      "restore_and_verify_seconds": 0.36,
+      "checkpoint_sha256": "a580ff1b6ed0fd37328014b4142f56e6cc9c23609f2ffb17ccb52ebe044804d6",
+      "max_reload_logit_difference": 0.0,
+      "estimates": {
+        "30000": {
+          "training_min_per_epoch": 2.23,
+          "run_min_if_1_save": 22.74,
+          "run_min_if_10_saves": 22.75
+        },
+        "40000": {
+          "training_min_per_epoch": 2.97,
+          "run_min_if_1_save": 30.17,
+          "run_min_if_10_saves": 30.18
+        }
+      }
+    }
+  },
+  "measurement_files": {
+    "full": "/content/drive/MyDrive/CMP4509_Stage7/feasibility/652a0951e25a4fdcae04afe9853b9522/full.json",
+    "lora8": "/content/drive/MyDrive/CMP4509_Stage7/feasibility/2c27c3e702154767986422e2e1d91900/lora8_benchmark.json"
+  },
+  "process_note": "Full FT ran in the notebook process. LoRA r=8 ran in a fresh subprocess on the same T4. Each method passed its own zero-allocated start check."
+}

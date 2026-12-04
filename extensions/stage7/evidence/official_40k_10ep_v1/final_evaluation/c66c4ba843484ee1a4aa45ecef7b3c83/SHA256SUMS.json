@@ -1,0 +1,16 @@
+{
+  "full_seed123.json": "a3edc7cd836f7a3070e450b1f83a128f81e9cf0dd85aaa7c05223f92a9103a52",
+  "full_seed123_predictions.json": "53227a9b52e7fb6c0957487b734bbada30462bee238fbe498f9f67dc9f508fc6",
+  "full_seed17.json": "296bc02a48d0e8fadde21a82a963ad902c013c6178eadec8fabff4e4e30dd331",
+  "full_seed17_predictions.json": "8a1122e820e4d7650aad3f56b6c82fb856f7b657e26b28180954de43cc9a1bfb",
+  "full_seed42.json": "5e4197e2c4c1fc6e086debc827844cc7f46bd4a2d6592a8ec84cf65b82187040",
+  "full_seed42_predictions.json": "59dcae313a2a427392a744c96ea0b36f1dd9c672bff40f99321ec4681dd51b5c",
+  "lora8_seed123.json": "71d5711c2616e23b28790c7cbb2a7bc004b6ffb2543bb9e48c8480553f6f2c33",
+  "lora8_seed123_predictions.json": "c828e40a5ea4eabcf9f8b2f42d65d1cbc748fa460606b346f03f16bf0ac466f1",
+  "lora8_seed17.json": "aea8abeb969bde982730776442fb4d978d0757e643836dffe596bddd3c911474",
+  "lora8_seed17_predictions.json": "99fd9ef58c5718c340ae62cbe7234a0b5a90f33d0f610b670d11657dd3a60cc5",
+  "lora8_seed42.json": "2146ed293ec3cfe8a12110bd11ea48f49df85323da7b3f14a15b55c72f8393ae",
+  "lora8_seed42_predictions.json": "8294220725cb3927bbc9164b874a645df17ab08e9b984274ce4dd593059fe1b7",
+  "provenance.json": "9dea336c2223c471beebc1ea3226de792b8ef76a19c2403000ea74b3b7e8a35e",
+  "summary.json": "fff11e7f4f743e7cf1bc1414991a7474bbe5af1242605bcdb94e3bd8bd484aa7"
+}

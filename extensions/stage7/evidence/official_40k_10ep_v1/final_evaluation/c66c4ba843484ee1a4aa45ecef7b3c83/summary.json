@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "runs": 6,
+  "predictions": 5232,
+  "selection_sha256": "85d28044fd5cb96fccdf88d995049545579c127ff5d2c51575f2682e9cead233",
+  "by_method": {
+    "full": {
+      "accuracy_pct_mean": 94.53363914373088,
+      "accuracy_pct_sample_sd": 0.5656975759537005,
+      "cross_entropy_mean": 0.25028645683394213,
+      "cross_entropy_sample_sd": 0.043469584704369964
+    },
+    "lora8": {
+      "accuracy_pct_mean": 94.30428134556574,
+      "accuracy_pct_sample_sd": 0.43416730472478465,
+      "cross_entropy_mean": 0.22237154165015832,
+      "cross_entropy_sample_sd": 0.01109421062587641
+    }
+  },
+  "full_minus_lora_percentage_points_by_seed": {
+    "17": 0.4587155963302725,
+    "42": 0.5733944954128489,
+    "123": -0.34403669724770714
+  },
+  "full_minus_lora_percentage_points_mean": 0.2293577981651381
+}

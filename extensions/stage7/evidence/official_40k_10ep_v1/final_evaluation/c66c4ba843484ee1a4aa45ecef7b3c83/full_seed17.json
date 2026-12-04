@@ -1,0 +1,23 @@
+{
+  "method": "full",
+  "seed": 17,
+  "selected_epoch": 7,
+  "checkpoint_sha256": "2d4a39c2c8bddf67b7ad1886fe4abfe18d56117c9737d977a6a114d1b0a7ccd5",
+  "training_transformers": "5.22.1",
+  "examples": 872,
+  "correct": 822,
+  "accuracy": 0.9426605504587156,
+  "cross_entropy": 0.2508694582276565,
+  "confusion_matrix_true_rows_predicted_columns": [
+    [
+      397,
+      31
+    ],
+    [
+      19,
+      425
+    ]
+  ],
+  "predictions_file": "full_seed17_predictions.json",
+  "predictions_sha256": "8a1122e820e4d7650aad3f56b6c82fb856f7b657e26b28180954de43cc9a1bfb"
+}
