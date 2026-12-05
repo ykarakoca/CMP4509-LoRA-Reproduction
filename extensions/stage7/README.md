@@ -4,6 +4,12 @@ This directory extends the four-method Stage 5 reproduction at commit `ff0bffcbb
 
 [Protocol](evidence/official_40k_10ep_v1/locked/configs/protocol.json) · [Split manifest](evidence/official_40k_10ep_v1/locked/configs/sst2_split_manifest.json) · [Locked source](evidence/official_40k_10ep_v1/locked/src/) · [Checkpoint index](evidence/official_40k_10ep_v1/selection_lock/selected_checkpoints.json) · [Final evaluator](evidence/reproduction/stage7_final_evaluation_colab.py) · [Per-run CSV](results/per_run.csv) · [Summary JSON](results/summary.json)
 
+## Stage 7 — Saved-Evidence Reconstruction and CPU Verification
+
+[Open the Stage 7 notebook in Colab](https://colab.research.google.com/github/ykarakoca/CMP4509-LoRA-Reproduction/blob/main/notebooks/stage7_audit.ipynb). Select a CPU runtime and choose **Runtime → Run all**. The notebook retrieves the public evidence at `49305e3cf873ec2b30ef53867ce02eed14c219ed`, calls the audit below, checks every published result field, displays the per-run and aggregate tables, and writes `per_run.csv`, `summary.json` and `stage5_vs_stage7.csv`. It prints the output folder for download through the Files pane.
+
+This verifies the archived outputs. A requirement to train all six models afresh on a public GPU would require a separate training and evaluation workflow. This CPU notebook does not fulfill that fresh-training requirement.
+
 ## Run the evidence audit
 
 From the repository root, run the following with Python 3.9 or later. No GPU, third-party Python packages, model download or account is required. The script reads this extension and the baseline manifest and predictions from the same checkout.

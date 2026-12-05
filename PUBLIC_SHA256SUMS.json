@@ -1,6 +1,6 @@
 {
   ".gitignore": "008fbf4e65d9c70005a7b1264542dfe5e0c330b2366450f90900aeee15a9da3b",
-  "README.md": "029b48882821d24ed81f0b44239f9e8e841d0660d82962a890baf86f47190514",
+  "README.md": "9d73c72247bed69a6952c7ed61a721b7fd10f975bde0326befea49a86058c8d1",
   "THIRD_PARTY_NOTICES.md": "96266b035f7bb078fbfc26dbc1813c2f16622c0ac67a89268a225f5f1b3e9fb7",
   "configs/protocol.json": "5433dadcd18642db88a4046e3d5a28e5a229c1b0fb74a96260a6eaa104a7eddf",
   "configs/sst2_split_manifest.json": "87e339872001009404a051943c1f9096bda8f1093101c06535cf8568c5ba69ca",
@@ -8,7 +8,9 @@
   "docs/PACKAGING_CHANGES.md": "d327aecd47e5d47661499da088e2eace8aff6646cb631f5c957cde042af06acb",
   "docs/VALIDATION.json": "29fc5378d40a3fbb7190888e79de9f035a2925ed4a98cc05f8f3a221039ca64a",
   "docs/provenance.json": "ada1cb922e2f38f8b44dbd6814fbca94d15543b0d648406f2f4625c8b9e74cfc",
+  "extensions/stage7/README.md": "d93fdf60897bc3a45f57032ef7998714c2e258217b12418d4f709ec405ba153b",
   "notebooks/reproduce.ipynb": "8fc9cd6c345dcbdf5930a4e65ec0449daf4d08436ba0c8e94e14f9439ccd5013",
+  "notebooks/stage7_audit.ipynb": "26a7941a1c55489dc94cce5124b38faafb795f5fa91e47f16faf36470f6d2161",
   "requirements.txt": "a36a119c8f67332c07c6b8065a9562fdbef2489a6c596619ceaf68f2f9da576b",
   "results/frozen/full_seed123.json": "7574efcd5d459ae1c75feaea154633b8eb33cd97bc0e317b8eb5b726ac11e1d3",
   "results/frozen/full_seed123_predictions.json": "105722b64b2bb4ef84e69c74b898ea9b868a2c3cdbfd7b3bae71b5fadb698de3",

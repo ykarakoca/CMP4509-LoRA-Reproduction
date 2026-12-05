@@ -13,7 +13,9 @@ Can a custom PyTorch implementation of LoRA approach full fine-tuning accuracy o
 
 **Stage 5:** [Open the baseline notebook in Colab](https://colab.research.google.com/github/ykarakoca/CMP4509-LoRA-Reproduction/blob/main/notebooks/reproduce.ipynb) or [browse the exact commit verified in Stage 6](https://github.com/ykarakoca/CMP4509-LoRA-Reproduction/tree/ff0bffcbb1ac81f306c5767caab371609f04772a).
 
-**Stage 7:** [Extension and execution guide](extensions/stage7/README.md) · [locked protocol](extensions/stage7/evidence/official_40k_10ep_v1/locked/configs/protocol.json) · [per-run results](extensions/stage7/results/per_run.csv) · [aggregate results](extensions/stage7/results/summary.json).
+The opening note in the baseline notebook and the header in `requirements.txt` describe the original packaging date. Stage 6 subsequently completed all 12 GPU runs and reproduced all 10,464 final predictions.
+
+**Stage 7:** [Open the saved-evidence CPU notebook in Colab](https://colab.research.google.com/github/ykarakoca/CMP4509-LoRA-Reproduction/blob/main/notebooks/stage7_audit.ipynb) · [Extension and execution guide](extensions/stage7/README.md) · [locked protocol](extensions/stage7/evidence/official_40k_10ep_v1/locked/configs/protocol.json) · [per-run results](extensions/stage7/results/per_run.csv) · [aggregate results](extensions/stage7/results/summary.json).
 
 On the same 872 evaluation examples, Stage 7 Full FT averaged **94.5336 ± 0.5657%** accuracy and LoRA r=8 averaged **94.3043 ± 0.4342%** (mean ± sample SD). The mean gap was **0.2294 percentage points**. LoRA trained 887,042 parameters versus 124,647,170, used 31.08 versus 52.85 training minutes and peaked at 0.946 versus 2.541 GiB of allocated GPU memory. Training-set size and epoch count increased together. Each stage has its own three-seed summaries.
 
@@ -33,6 +35,8 @@ python extensions/stage7/audit.py --output ../stage7-audit
 | LoRA r=8 | 92.3165 ± 0.1986 | 887,042 | 4.0162 ± 0.0446 | 0.9327 ± 0.0009 |
 
 Three seeds: 17, 42, 123; sample SD uses ddof=1. LoRA counts include adapters and the 592,130-parameter classifier. r=2 has 99.4658% fewer trainable parameters than Full FT, at a mean accuracy difference of −0.1529 percentage points. This is descriptive closeness, not statistical equivalence.
+
+The [original report figure](results/original_analysis/accuracy_efficiency.pdf) uses diamonds for accuracy and bars for training time and peak allocated memory. The public analysis script draws diamonds with sample-SD error bars in all three panels. Both plots use the same seed measurements and units (%, minutes, GiB).
 
 ![Frozen results](results/original_analysis/accuracy_efficiency.png)
 
